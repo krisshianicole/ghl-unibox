@@ -1,0 +1,39 @@
+[build]
+  command = "npm run build"
+  publish = "dist"
+  functions = "netlify/functions"
+
+[functions.ghl]
+  timeout = 26
+
+[functions.ghl-sync]
+  timeout = 26
+
+[functions.ghl-conversations]
+  timeout = 15
+
+[functions.ghl-thread]
+  timeout = 20
+
+[functions.ghl-webhook]
+  timeout = 10
+
+[functions.ghl-tags]
+  timeout = 20
+
+[functions.ghl-contact-update]
+  timeout = 15
+
+[functions.ghl-reply]
+  timeout = 15
+
+[functions.ghl-mark-read]
+  timeout = 10
+
+[functions.ghl-phone]
+  timeout = 10
+
+[dev]
+  command = "vite"
+  port = 8888
+  targetPort = 3001
